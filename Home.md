@@ -1,4 +1,4 @@
 Welcome to the PyEAFE documentations.
 
-1. [[Installing-PyEAFE|Installation]]
+1. [[Installation|Installing-PyEAFE]]
 2. Example 1

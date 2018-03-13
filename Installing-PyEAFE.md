@@ -5,10 +5,10 @@ git clone https://github.com/thepnpsolver/pyeafe.git
 cd pyeafe
 ```
 Then execute
-```
+```shell
 python setup.py install
 ```
 or
-```
+```shell
 python setup.py install --user
 ```

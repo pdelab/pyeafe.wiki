@@ -12,3 +12,9 @@ or
 ```shell
 python setup.py install --user
 ```
+
+To test the installation you can run
+```Python
+import pyeafe
+pyeafe.run_tests()
+```
